@@ -1,0 +1,109 @@
+{
+  "name": "Sai Nithin Krishna Souram",
+  "title": "Artificial Intelligence Engineer | Machine Learning Engineer",
+  "tagline": "Building practical AI systems, ML products, and portfolio-grade engineering work.",
+  "summary": "AI/ML engineer focused on production-minded machine learning, deep learning, reinforcement learning, autonomous systems, and cloud-aligned AI workflows. Currently shaping a portfolio around applied intelligence, data products, and scalable engineering practices.",
+  "email": "sai.sianu.nithin@gmail.com",
+  "github": "https://github.com/Nithin9Krishna",
+  "linkedin": "https://www.linkedin.com/in/ssainithinkrishna/",
+  "avatar": "https://avatars.githubusercontent.com/u/99268147?v=4",
+  "location": "Chicago, IL",
+  "education": [
+    {
+      "institution": "DePaul University",
+      "degree": "Master's in Artificial Intelligence",
+      "period": "Ongoing / Recent",
+      "highlights": [
+        "Advanced AI and machine learning study",
+        "Portfolio and project-oriented development"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Tata Consultancy Services",
+      "role": "Senior System Engineer",
+      "period": "Recent",
+      "description": "Worked on engineering systems and enterprise-grade problem solving while building specialization in AI, ML, and cloud-aligned solutions."
+    }
+  ],
+  "skills": {
+    "Artificial Intelligence": 92,
+    "Machine Learning": 90,
+    "Deep Learning": 86,
+    "Reinforcement Learning": 80,
+    "Python": 93,
+    "PyTorch": 84,
+    "TensorFlow": 81,
+    "Computer Vision": 78,
+    "NLP": 77,
+    "Cloud AI": 79,
+    "Docker": 74,
+    "Data Science": 88
+  },
+  "certifications": [],
+  "posts": [
+    {
+      "title": "AI, systems, and real-world engineering",
+      "preview": "A portfolio should prove engineering ability, not just list buzzwords. This site is designed around that principle.",
+      "link": "https://www.linkedin.com/in/ssainithinkrishna/",
+      "image": null
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI_Resume_Analyzer",
+      "description": "AI-focused resume analysis project built in Python.",
+      "language": "Python",
+      "url": "https://github.com/Nithin9Krishna/AI_Resume_Analyzer",
+      "stars": 0,
+      "topics": ["AI", "Resume Analysis", "Python"],
+      "featured": true
+    },
+    {
+      "name": "smart-dataset-cleaner",
+      "description": "Data-cleaning utility focused on preparing datasets for downstream ML workflows.",
+      "language": "Python",
+      "url": "https://github.com/Nithin9Krishna/smart-dataset-cleaner",
+      "stars": 0,
+      "topics": ["Data Cleaning", "ML", "Python"],
+      "featured": true
+    },
+    {
+      "name": "ml_from_scratch",
+      "description": "Machine learning concepts implemented from scratch for deeper algorithmic understanding.",
+      "language": "Python",
+      "url": "https://github.com/Nithin9Krishna/ml_from_scratch",
+      "stars": 0,
+      "topics": ["Machine Learning", "Algorithms", "Python"],
+      "featured": true
+    },
+    {
+      "name": "AI2_Final_Project",
+      "description": "Academic AI project showcasing applied problem-solving and experimentation.",
+      "language": "Python",
+      "url": "https://github.com/Nithin9Krishna/AI2_Final_Project",
+      "stars": 0,
+      "topics": ["Artificial Intelligence", "Academic Project"],
+      "featured": false
+    },
+    {
+      "name": "Papers",
+      "description": "Collection of technical papers and supporting study material.",
+      "language": "Documentation",
+      "url": "https://github.com/Nithin9Krishna/Papers",
+      "stars": 0,
+      "topics": ["Research", "Papers"],
+      "featured": false
+    },
+    {
+      "name": "Apple",
+      "description": "Swift-based repository demonstrating platform-specific engineering work.",
+      "language": "Swift",
+      "url": "https://github.com/Nithin9Krishna/Apple",
+      "stars": 0,
+      "topics": ["Swift", "App Development"],
+      "featured": false
+    }
+  ]
+}

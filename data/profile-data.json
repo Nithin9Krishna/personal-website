@@ -1,0 +1,66 @@
+{
+  "personal": {
+    "name": "Sai Nithin Krishna Souram",
+    "firstName": "Sai Nithin",
+    "title": "Artificial Intelligence Engineer | Machine Learning Engineer",
+    "email": "sai.saianu.nithin@gmail.com",
+    "phone": "+1 331-666-3092",
+    "github": "https://github.com/Nithin9Krishna",
+    "linkedin": "https://www.linkedin.com/in/ssainithinkrishna/",
+    "avatar": "/images/profile-hero.jpg",
+    "location": "Chicago, IL, USA",
+    "heroTitle": "Building production-ready AI systems that scale.",
+    "heroBody": "I am an Artificial Intelligence engineer with 5+ years of experience designing and deploying end-to-end machine learning systems, specializing in deep learning, transformer architectures, retrieval-augmented generation (RAG), and scalable AI infrastructure. My work spans research-driven AI development and enterprise-grade ML deployment including distributed model pipelines, cloud AI platforms, and real-world intelligent systems. I focus on building AI systems that move beyond experiments — systems that run reliably in production environments.",
+    "summary": "Senior AI/ML Engineer with 5+ years of experience building and deploying end-to-end machine learning systems using transformer architectures, retrieval-augmented generation, and MLOps best practices. Skilled in Python-based model development, scalable pipeline optimization, and distributed AI solutions. Delivered measurable improvements including a 25% increase in model accuracy and a 30% reduction in processing times through architecture and deployment optimization."
+  },
+  "achievements": [
+    { "title": "Gemini Enterprise Agent Ready", "subtitle": "Google Developer Program", "url": "https://developers.google.com/profile/badges/community/gear/" },
+    { "title": "GitHub Quickdraw", "subtitle": "GitHub achievement unlocked", "url": "https://github.com/users/Nithin9Krishna/achievements/quickdraw" },
+    { "title": "Graduate Assistant", "subtitle": "DePaul University", "url": "https://www.depaul.edu/" },
+    { "title": "Open to Work", "subtitle": "AI Engineer / ML Engineer roles", "url": "https://www.linkedin.com/in/ssainithinkrishna/" }
+  ],
+  "quickLinks": [
+    { "label": "GitHub", "url": "https://github.com/Nithin9Krishna", "description": "Code, repositories, and public work" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ssainithinkrishna/", "description": "Professional profile and recent activity" },
+    { "label": "Email", "url": "mailto:sai.saianu.nithin@gmail.com", "description": "Direct recruiter contact" },
+    { "label": "Resume", "url": "/resume/Sai-Nithin-Krishna-Souram-AI-Engineer.pdf", "description": "Download the latest resume PDF" }
+  ],
+  "allRepos": [
+    { "name": "Apple", "url": "https://github.com/Nithin9Krishna/Apple", "description": "Swift project showcasing Apple ecosystem development and broader engineering range beyond ML.", "language": "Swift", "stars": 0, "forks": 0, "homepage": null, "topics": [] },
+    { "name": "MUMPS_basics", "url": "https://github.com/Nithin9Krishna/MUMPS_basics", "description": "Exploratory repository demonstrating language breadth and systems curiosity.", "language": "M", "stars": 0, "forks": 0, "homepage": null, "topics": [] },
+    { "name": "RAT", "url": "https://github.com/Nithin9Krishna/RAT", "description": "JavaScript project in the public portfolio set.", "language": "JavaScript", "stars": 0, "forks": 0, "homepage": null, "topics": [] },
+    { "name": "ml_from_scratch", "url": "https://github.com/Nithin9Krishna/ml_from_scratch", "description": "From-first-principles machine learning implementation repo for strengthening algorithmic understanding and model intuition.", "language": "Python", "stars": 0, "forks": 0, "homepage": null, "topics": [] },
+    { "name": "smart-dataset-cleaner", "url": "https://github.com/Nithin9Krishna/smart-dataset-cleaner", "description": "Automation-oriented data cleaning utility for improving dataset quality and reducing friction in machine learning workflows.", "language": "Python", "stars": 0, "forks": 0, "homepage": "https://smart-dataset-cleaner.streamlit.app/", "topics": [] },
+    { "name": "AI_Resume_Analyzer", "url": "https://github.com/Nithin9Krishna/AI_Resume_Analyzer", "description": "Python-based AI project for resume analysis and document intelligence, aligned with practical recruiter-facing workflows.", "language": "Python", "stars": 0, "forks": 0, "homepage": null, "topics": [] },
+    { "name": "Papers", "url": "https://github.com/Nithin9Krishna/Papers", "description": "Research papers, reviews, and technical writing portfolio.", "language": null, "stars": 0, "forks": 0, "homepage": null, "topics": [] },
+    { "name": "AI2_Final_Project", "url": "https://github.com/Nithin9Krishna/AI2_Final_Project", "description": "Autonomous driving using CARLA simulator with reinforcement learning workflows for lane navigation and decision-making.", "language": "Python", "stars": 0, "forks": 0, "homepage": null, "topics": [] }
+  ],
+  "about": [
+    "I build AI systems with a production mindset: measurable performance gains, clean deployment paths, and reliable operations after launch.",
+    "My background combines enterprise engineering at Tata Consultancy Services with graduate-level AI research at DePaul University, giving me both delivery discipline and research depth.",
+    "I work across the full AI lifecycle — data pipelines, model development, evaluation, deployment, monitoring, and platform integration — with a strong bias toward systems that scale beyond prototypes."
+  ],
+  "skillGroups": [
+    { "title": "AI & Generative AI", "skills": [ { "name": "Transformer Architectures", "level": 92 }, { "name": "Retrieval-Augmented Generation", "level": 90 }, { "name": "Deep Learning", "level": 90 }, { "name": "Prompt Engineering", "level": 86 } ] },
+    { "title": "ML Engineering", "skills": [ { "name": "Python", "level": 95 }, { "name": "PyTorch", "level": 88 }, { "name": "TensorFlow / Keras", "level": 84 }, { "name": "OpenCV", "level": 78 } ] },
+    { "title": "Platforms & Deployment", "skills": [ { "name": "AWS SageMaker", "level": 86 }, { "name": "Docker", "level": 88 }, { "name": "Kubernetes", "level": 80 }, { "name": "MLflow", "level": 82 } ] },
+    { "title": "Engineering Stack", "skills": [ { "name": "FastAPI", "level": 84 }, { "name": "TypeScript", "level": 74 }, { "name": "SQL", "level": 80 }, { "name": "CI/CD", "level": 82 } ] }
+  ],
+  "projects": [
+    { "name": "Autonomous Driving using CARLA Simulator", "slug": "AI2_Final_Project", "description": "Reinforcement learning project for autonomous driving in CARLA using PPO and A2C, with pipeline design focused on lane navigation, real-time decision-making, and simulation-to-real-world reasoning.", "language": "Python", "stars": 0, "forks": 0, "featured": true, "tags": ["Reinforcement Learning", "CARLA", "PPO", "A2C", "Autonomous Driving"], "repoUrl": "https://github.com/Nithin9Krishna/AI2_Final_Project", "demoUrl": null },
+    { "name": "AI Resume Analyzer", "slug": "AI_Resume_Analyzer", "description": "Python-based AI project for resume analysis and document intelligence, aligned with practical recruiter-facing workflows and NLP-driven candidate evaluation use cases.", "language": "Python", "stars": 0, "forks": 0, "featured": true, "tags": ["NLP", "Resume Analysis", "Python", "Applied AI"], "repoUrl": "https://github.com/Nithin9Krishna/AI_Resume_Analyzer", "demoUrl": null },
+    { "name": "Smart Dataset Cleaner", "slug": "smart-dataset-cleaner", "description": "Automation-oriented data cleaning utility for improving dataset quality and reducing friction in machine learning workflows.", "language": "Python", "stars": 0, "forks": 0, "featured": true, "tags": ["Data Quality", "Automation", "Python", "ML Tooling"], "repoUrl": "https://github.com/Nithin9Krishna/smart-dataset-cleaner", "demoUrl": "https://smart-dataset-cleaner.streamlit.app/" }
+  ],
+  "research": [
+    { "title": "Application of Robotics", "summary": "Discusses how robotics transforms healthcare, agriculture, manufacturing, and defense, including ethical, social, and economic implications.", "tags": ["Robotics", "Applied Research"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Research_paper_1_Robotic.pdf" },
+    { "title": "Application of Robotics – New Edition", "summary": "Focused analysis on AI integration in defense, healthcare, and autonomous vehicles, including UAVs, bomb-disposal robots, and swarm robotics.", "tags": ["Defense Robotics", "Autonomous Systems", "AI Integration"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Research_paper_1_Robotic_new.pdf" },
+    { "title": "Exploring the Design, Sensors, and Challenges of Modern Robotic Systems", "summary": "Examines the role of sensors in industrial, humanoid, and autonomous robots, comparing design efficiency, flexibility, and deployment challenges.", "tags": ["Sensors", "Robotics", "System Design"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Research_paper_2_Robot_Designs.pdf" },
+    { "title": "Exploring Minimal-Sensing Robotics", "summary": "Analyzes energy-efficient robotic systems using passive dynamic walkers, weasel ball robots, and soft manipulators with minimal sensing.", "tags": ["Minimal Sensing", "Soft Robotics", "Energy Efficiency"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Research_paper_3_Exploring_Minimal_Sensing_Robotics__Passive_Dynamic_Walkers__Weasel_Ball_Robots__and_Soft_Robot_Manipulators.pdf" },
+    { "title": "AI-Driven Robotic Security Surveillance System", "summary": "Peer review of a Unitree Go1 robot-dog system using MQTT communication, MobileNet vision, and real-time patrolling workflows.", "tags": ["Peer Review", "Security Robotics", "Computer Vision"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Peer_Reviews_1_AI_Driven_Robotic_Security_Surveillance_System.pdf" },
+    { "title": "Fine-tuning Existing LLMs for Translation of Academic Papers", "summary": "Reviews fine-tuning of mBART and MarianMT with the ASPEC dataset on Google Cloud Vertex AI for scientific translation workflows.", "tags": ["LLMs", "Translation", "Vertex AI"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Peer_Reviews_2_Fine_tuning_existing_LLMs_for_translation_of_academic_papers.pdf" },
+    { "title": "Explainable Artificial Intelligence for Autonomous Driving", "summary": "Critiques XAI frameworks for autonomous vehicles using RL, CNNs, and vision-language models.", "tags": ["XAI", "Autonomous Driving", "Peer Review"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Paper_review_3.pdf" },
+    { "title": "Cosmos World Foundation Model Platform for Physical AI", "summary": "Review of NVIDIA’s Physical AI framework covering video tokenization, world modeling, and reinforcement learning for embodied systems.", "tags": ["Physical AI", "World Models", "NVIDIA"], "url": "https://github.com/Nithin9Krishna/Papers/blob/main/Paper_review_2.pdf" }
+  ],
+  "resume": { "publicPath": "/resume/Sai-Nithin-Krishna-Souram-AI-Engineer.pdf", "sourcePath": "/home/nitin/Downloads/0315/Sai Nithin Krishna  Souram_AI Engineer New Grad 2025-2026 - Poe (Remote)_20260315.pdf" },
+  "github": { "username": "Nithin9Krishna", "repoCount": 8, "followers": 0, "following": 0, "profileUrl": "https://github.com/Nithin9Krishna" }
+}
